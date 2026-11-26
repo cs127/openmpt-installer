@@ -49,7 +49,7 @@ fi
 # Handle short options.
 if [[ $1 != --* ]]
 then
-    while getopts "s" opt
+    while getopts "sp" opt
     do
         case $opt in
             s) args+="/shared " ;;
