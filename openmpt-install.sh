@@ -1,13 +1,13 @@
 #!/bin/bash
 
 # cs127's OpenMPT install/update script for Linux
-# version 0.5.0
+# version 0.5.1
 
 # https://cs127.github.io
 
 
 
-SCRIPTVER=0.5.0
+SCRIPTVER=0.5.1
 DEPS_COMMON=()
 DEPS_INSTALL=("wine" "curl" "jq" "unzip")
 DEPS_UNINSTALL=()
